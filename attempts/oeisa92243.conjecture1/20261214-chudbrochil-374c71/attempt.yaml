@@ -1,0 +1,27 @@
+schema: 1
+id: 20261214-chudbrochil-374c71
+problem: oeisa92243.conjecture1
+kind: proof
+title: "Kernel-checked prime table: the tug-of-war score is positive at n = 261150"
+claim: "Proves the formal statement: a 261150 = 1 > 0. The primes up to 3,666,581 are computed in the kernel (decide +kernel, no native_decide) with a primality test gcd(m, lcm(1..1914)) = 1 (lcm(1..43) below 44^2) justified by one general lemma, visiting odd candidates only, in 459 chunks of 8,000 integers tied to Nat.count, Nat.nth and a by an invariant. The answer was already implied by the OEIS A092243 table to n = 965,562 and by A269737; this attempt only formalises it."
+files:
+  - solution.lean
+submitter:
+  github: chudbrochil
+people:
+  - name: Anthony Galczak
+    github: Chudbrochil
+    role: author (directed the work; chose the problem; reviewed and submitted)
+models:
+  - name: claude
+    provider: anthropic
+    role: co-author (wrote the Lean proof and the witness computation under the author's direction)
+  - name: python
+    provider: tool
+    role: computation
+mode: human_ai
+created: 2026-12-14
+licence: CC-BY-4.0
+declarations:
+  rights: true
+  disclosure_complete: true
